@@ -1,6 +1,6 @@
 // Viz Magic — Service Worker
 var PREVIOUS_CACHE_NAME = 'viz-magic-v218';
-var CACHE_NAME = 'viz-magic-v246-login-links-20261201';
+var CACHE_NAME = 'viz-magic-v247-login-import-20261201';
 var NAVIGATION_TIMEOUT_MS = 3500;
 var RUNTIME_TIMEOUT_MS = 2500;
 var APP_SHELL_ASSETS = [
