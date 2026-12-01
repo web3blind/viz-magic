@@ -110,6 +110,12 @@ body {
 .form-group { margin-bottom: 16px; }
 .form-group label { display: block; margin-bottom: 6px; color: var(--color-text-muted); font-weight: 600; }
 .login-form { display: flex; flex-direction: column; gap: 12px; }
+.login-screen a,
+.login-screen a:visited {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
 .login-key-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 .login-key-actions .btn { flex: 1 1 140px; }
 .login-help,
